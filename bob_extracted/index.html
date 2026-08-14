@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>la aventura de bob</title>
+    <script src="p5.js"></script>
+    <script src="p5.play.js"></script>
+    <script src="p5.sound.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.9.0/addons/p5.dom.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="./sprites/logo.png" type="image/x-icon">
+</head>
+<body>
+    <!-- Pantalla de patrocinadores (oculta por defecto) -->
+    <div id="info" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.85); z-index:999; text-align:center;">
+        <img src="./sprites/sponsor.png" style="max-height:80vh; margin-top:5vh;">
+        <br>
+        <button onclick="cerrarCreditos()" style="margin-top:20px; font-size:1.5rem; padding:10px 30px; cursor:pointer;">Cerrar</button>
+    </div>
+    
+    <!--
+      Cada archivo se carga en orden. El orden importa: 01_variables.js
+      debe ir primero porque los demás archivos usan esas variables,
+      y 11_bucle_principal.js debe ir de último porque su función
+      draw() llama a funciones definidas en todos los demás archivos.
+    -->
+    <script src="js/01_variables.js"></script>
+    <script src="js/02_carga.js"></script>
+    <script src="js/03_configuracion.js"></script>
+    <script src="js/04_jugador.js"></script>
+    <script src="js/05_escenario.js"></script>
+    <script src="js/06_enemigos.js"></script>
+    <script src="js/07_boss.js"></script>
+    <script src="js/08_armas.js"></script>
+    <script src="js/09_vidas.js"></script>
+    <script src="js/10_menu.js"></script>
+    <script src="js/11_bucle_principal.js"></script>
+</body>
+</html>
