@@ -80,7 +80,7 @@ function controlarJugador() {
     // Cuando termina la animación de ataque, Bob puede volver a moverse normal
     if (bob.getAnimationLabel() == "atacar" && bob.animation.getFrame() == bob.animation.getLastFrame()) {
         bob.atacando = false;
-        bob.saltando = false;
+        
     }
 
     moverIslas();

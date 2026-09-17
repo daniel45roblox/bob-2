@@ -2,6 +2,22 @@
 function iniciarNivel2() {
     console.log("Estamos en nivel 2")
     nivel_actual = 2;
+    corazones=3
+    bazoocaEnPantalla=false
+    bossVida=bossVidaMax
+    bob.powerup=false
+
+    vidas.forEach(corazon => {
+        if (corazon && !corazon.removed) {
+            corazon.remove();
+        }
+    });
+    for (let i = 0; i < corazones; i++) {
+        crearCorazon(i);
+    }
+
+    bazooca_grupo.forEach(bazuca => bazuca.remove());
+    balas_grupo.forEach(bala => bala.remove());
     fondoNivel2.resize(width, height);
     arbustosImg.invisible = true;
     arbustosImg.height=0;

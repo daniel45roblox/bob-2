@@ -65,7 +65,7 @@ var bossBarraX = 50;          // posición X de la barra de vida del jefe en la 
 var bossBarraY = 30;          // posición Y de la barra de vida del jefe en la pantalla
 var bossBarraAncho = 400;     // ancho de la barra de vida
 var bossBarraAlto = 20;       // alto de la barra de vida
-var bossDaño = 1;             // cuánta vida le quita cada disparo al jefe
+var bossDaño = 0.5;             // cuánta vida le quita cada disparo al jefe
 var boss = null;              // aquí se guarda el sprite del jefe una vez se crea
 
 var tiempoDisparoBoss = 0;        // contador para saber cuándo el jefe dispara de nuevo
