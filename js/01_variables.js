@@ -81,3 +81,7 @@ var musica = null;
 var nivel_actual = 1;
 
 var enemigos_lista_nivel2 = ["blaster_rob"];
+
+var cooldown = 60
+
+var recordatorio_de_disparo = -1

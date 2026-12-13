@@ -69,9 +69,10 @@ function controlarJugador() {
         bob.changeAnimation("quieto");
     }
 
-    // --- Tecla "z": disparar la bazuca (solo si Bob ya la recogió) ---
-    if (keyWentDown("z") && bob.powerup) {
+    // --- Tecla "z": disparar la bazuca (solo si Bob ya la recogió y va a tener cooldown) ---
+    if (keyWentDown("z") && bob.powerup && frameCount - recordatorio_de_disparo >=cooldown) {
         bazooca();
+        recordatorio_de_disparo = frameCount
         bob.changeAnimation("atacar");
         bob.animation.changeFrame(0);
         bob.atacando = false;
